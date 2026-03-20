@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #d8d9d0;
+}
+
+header {
+    background-color: #593235;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 3px;
+    margin-right: 75px;
+}
+
+.menu li a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.menu li a:hover {
+    background-color: #d8d9d0;
+    color: #0d0d0d;
+}
+
+main {
+    padding: 40px;
+    padding-top: 120px;
+}
+
+.page-section {
+    display: none;
+}
+
+.page-section.active {
+    display: block;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    font-size: 30px;
+    font-weight: bold;
+    white-space: nowrap;
+    color: white;
+    right: auto;
+    margin-left: 35px;
+}
+
+.logo-img {
+    font-family: 'RolieTwily', cursive;
+    letter-spacing: 2.5px;
+}
+
+.logo img {
+    height: 120px;
+    width: auto;
+}
+
+.titulo-sobre {
+    font-family: 'PerfectlyVintages', cursive;
+    font-size: 30px;
+    color: #593235;
+    font-weight: normal;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+@font-face {
+    font-family: 'PerfectlyVintages';
+    src: url('fontes/perfectly.otf/Perfectly Vintages Font by Keithzo.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'RolieTwily';
+    src: url('fontes/rolie.otf/Rolie Twily.otf') format('opentype');
+}
+
+.content-section {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.text-content {
+    flex: 1;
+}
+
+.text-content p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-top: 30px;
+}
+
+.text-content p:first-child {
+    margin-top: 0;
+}
+
+.sobre-projeto-p1 {
+    margin-top: 0;
+}
+.sobre-projeto-p2 {
+    margin-top: 55px;
+}
+.sobre-projeto-p3 {
+    margin-top: 40px;
+}
+.preservacao-p4 {
+    margin-top: 10px;
+}
+
+.image-column {
+    width: 200px;
+}
+
+.image-column.small-images {
+    width: 180px;
+}
+
+.image-column.extra-small-images {
+    width: 108px;
+}
+
+.image-column img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.image-column img + img {
+    margin-top: 45px;
+}
+
+.image-column.extra-small-images img + img {
+    margin-top: 25px;
+}
+
+.imagens-influencia {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+.imagens-influencia img {
+    width: 190px;
+    height: auto;
+    border-radius: 0px;
+}
+
+#relato {
+    resize: none;
+    overflow: hidden;
+    min-height: 100px;
+    max-height: 150px;
+}
+
+#form-relato {
+    background-color: #593235;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px;
+    color: white;
+    border-radius: 10px;
+    max-width: 800px;
+    margin-top: 30px;
+    margin: 40px auto;
+    font-size: 19px;
+}
+
+#form-relato label {
+    display: block;
+    margin-top: 18px;
+}
+
+#form-relato input,
+#form-relato textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: #d8d9d0;
+    border: none;
+    line-height: 1.2;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#form-relato input:focus,
+#form-relato textarea:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+#form-relato button {
+    font-size: 19px;
+    padding: 10px 15px;
+    background-color: #593235;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0 auto;
+}
+
+#form-relato button:hover {
+    background-color: #d8d9d0;
+    color: #593235;
+}
+
+#relatos-enviados {
+    margin-top: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#relatos-enviados .relato-usuario {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: white;
+    color: #0d0d0d;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    margin-top: 10px;
+    max-width: 800px;
+    width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    font-size: 18px;
+    min-height: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#relatos-enviados .relato-usuario .user-details {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+#relatos-enviados .relato-usuario .user-details span {
+    font-weight: normal;
+    white-space: nowrap;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#relatos-enviados .relato-usuario {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #593235;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    margin-top: 10px;
+    max-width: 800px;
+    width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    font-size: 18px;
+}
+
+#relatos-enviados h2 {
+    text-align: center;
+    color: #593235;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+main > section > p {
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0;
+    margin-top: 30px;
+    line-height: 1.6;
+    font-size: 20px;
+    color: #0d0d0d;
+    text-align: left;
+}
+
+.page-section > :last-child {
+    margin-bottom: 10px !important;
+}
+
+#form-relato:last-child {
+    margin-bottom: 10px !important;
+}
+
+.rodape {
+    background-color: #593235;
+    color: white;
+    padding: 25px 50px;
+    text-align: center;
+    font-size: 19px;
+    margin-top: 0px;
+}
+
+.container-rodape {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.logo-footer {
+    display: flex;
+    font-family: 'RolieTwily', cursive;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0px;
+    color: white;
+    align-items: center;
+    gap: 1px;
+    font-size: 28px;
+    font-weight: bold;
+    white-space: nowrap;
+    letter-spacing: 2px;
+}
+
+.logo-footer img {
+    max-width: 55px;
+    margin-top: -3px;
+    height: auto;
+}
+
+.rodape p {
+    margin-top: 7px;
+    margin-bottom: 7px;
+    font-size: 19px;
+    line-height: 1.3;
+    color: white;
+    text-align: center;
+}
+
+#btn-topo {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 55px;
+    height: 55px;
+    background-color: rgb(170, 57, 16);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+#btn-topo:hover {
+    background-color: rgb(156, 53, 15);
+    transform: scale(1.1);
+}
+
+#btn-topo svg {
+    transform: translateX(-0.92px);
+}
